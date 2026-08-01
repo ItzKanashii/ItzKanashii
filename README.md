@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋  Hello, My name is Vishal Vikram Parth.<br><br> 🎓 Student of ISI Bangalore(B.Math) with a keen interest in statistics and computer science.<br> 💻  I work on projects that use data structures, probability, and algorithms.<br> 📊 Enthusiastic about solving problems from theoretical arguments to real-world coding difficulties.<br> My go to languages are Python, C++ and C.<br> Presently investigating probability theory, applied machine learning, and stochastic processes.<br><br> 📫 Let's connect and work together on projects that combine code and math.
+👋  Hello, My name is Vishal Vikram Parth.<br><br> 🎓 Student of ISI Delhi(M.Math) with a keen interest in mathematics, statistics and computer science.<br> 💻  I work on projects that use data structures, probability, and algorithms.<br> 📊 Enthusiastic about solving problems from theoretical arguments to real-world coding difficulties.<br> My go to languages are Python, C++ and C.<br> Presently investigating probability theory, applied machine learning, and stochastic processes.<br><br> 📫 Let's connect and work together on projects that combine code and math.
 
 
 ## 🌐 Socials:
